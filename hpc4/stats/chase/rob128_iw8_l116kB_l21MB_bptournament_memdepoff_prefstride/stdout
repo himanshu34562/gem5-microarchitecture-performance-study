@@ -1,0 +1,13 @@
+Global frequency set at 1000000000000 ticks per second
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.0.0.1
+gem5 compiled Sep  7 2025 10:08:28
+gem5 started Oct  5 2025 01:23:45
+gem5 executing on Ruturaj, pid 1812
+command line: /home/vedant/gem5/build/X86/gem5.opt /home/vedant/gem5/configs/se_oo.o3.py --cmd=/home/vedant/gem5/benchmarks/bin/chase.x86 '--options=20000 5000' --l1d_size=16kB --l1i_size=16kB --l2_size=1MB --rob_size=128 --issue_width=8 --branch-predictor=tournament --memdep=off --prefetcher=stride -r 1
+
+Starting simulation...
+done 9042
+Exiting @ tick 1514725000 because exiting with last active thread context
